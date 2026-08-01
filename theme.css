@@ -383,21 +383,21 @@ body {
   --color-pink: #C28BA0;
 
   /* --- Callout RGB (note/tip/info/warn/danger/quote) --- */
-  --callout-note: 217, 119, 87;
-  --callout-tip: 106, 141, 85;
-  --callout-info: 91, 127, 165;
-  --callout-warning: 192, 145, 58;
-  --callout-important: 217, 119, 87;
-  --callout-danger: 199, 86, 70;
+  --callout-note: rgb(217, 119, 87);
+  --callout-tip: rgb(106, 141, 85);
+  --callout-info: rgb(91, 127, 165);
+  --callout-warning: rgb(192, 145, 58);
+  --callout-important: rgb(217, 119, 87);
+  --callout-danger: rgb(199, 86, 70);
   --callout-error: 199, 86, 70;
-  --callout-quote: 158, 126, 168;
-  --callout-success: 106, 141, 85;
-  --callout-abstract: 91, 127, 165;
-  --callout-example: 158, 126, 168;
-  --callout-question: 192, 145, 58;
-  --callout-fail: 199, 86, 70;
-  --callout-todo: 91, 127, 165;
-  --callout-bug: 199, 86, 70;
+  --callout-quote: rgb(158, 126, 168);
+  --callout-success: rgb(106, 141, 85);
+  --callout-abstract: rgb(91, 127, 165);
+  --callout-example: rgb(158, 126, 168);
+  --callout-question: rgb(192, 145, 58);
+  --callout-fail: rgb(199, 86, 70);
+  --callout-todo: rgb(91, 127, 165);
+  --callout-bug: rgb(199, 86, 70);
 }
 
 
@@ -506,21 +506,21 @@ body {
   --color-pink: #D4A0B5;
 
   /* --- Callout RGB --- */
-  --callout-note: 232, 148, 90;
-  --callout-tip: 141, 184, 122;
-  --callout-info: 130, 160, 196;
-  --callout-warning: 212, 168, 75;
-  --callout-important: 232, 148, 90;
-  --callout-danger: 224, 96, 80;
+  --callout-note: rgb(232, 148, 90);
+  --callout-tip: rgb(141, 184, 122);
+  --callout-info: rgb(130, 160, 196);
+  --callout-warning: rgb(212, 168, 75);
+  --callout-important: rgb(232, 148, 90);
+  --callout-danger: rgb(224, 96, 80);
   --callout-error: 224, 96, 80;
-  --callout-quote: 184, 152, 192;
-  --callout-success: 141, 184, 122;
-  --callout-abstract: 130, 160, 196;
-  --callout-example: 184, 152, 192;
-  --callout-question: 212, 168, 75;
-  --callout-fail: 224, 96, 80;
-  --callout-todo: 130, 160, 196;
-  --callout-bug: 224, 96, 80;
+  --callout-quote: rgb(184, 152, 192);
+  --callout-success: rgb(141, 184, 122);
+  --callout-abstract: rgb(130, 160, 196);
+  --callout-example: rgb(184, 152, 192);
+  --callout-question: rgb(212, 168, 75);
+  --callout-fail: rgb(224, 96, 80);
+  --callout-todo: rgb(130, 160, 196);
+  --callout-bug: rgb(224, 96, 80);
 }
 
 
